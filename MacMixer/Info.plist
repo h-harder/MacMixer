@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>MacMixer</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.macmixer.app</string>
+    <key>CFBundleName</key>
+    <string>MacMixer</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>MacMixer needs microphone access to process and route audio input through the virtual audio device.</string>
+    <key>NSMainStoryboardFile</key>
+    <string></string>
+    <key>LSUIElement</key>
+    <false/>
+</dict>
+</plist>
